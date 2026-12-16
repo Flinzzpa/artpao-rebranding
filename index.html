@@ -47,12 +47,12 @@ nav{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-conte
 .wa-icon{width:16px;height:16px}
 
 .hero{position:relative;min-height:620px;padding:140px 28px 110px;overflow:hidden;text-align:center;background:#1a0b05;isolation:isolate}
-.hero-bg{position:absolute;inset:0;background:url('img/morango-rustico.jpg') center/cover no-repeat;z-index:0}
+.hero-bg{position:absolute;inset:0;background:url('img/hero-bolo-rosa.jpg') center/cover no-repeat;z-index:0}
 .hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.6) 100%);z-index:1}
 .hero-grid{position:relative;z-index:2;max-width:820px;margin:0 auto;display:flex;flex-direction:column;align-items:center}
 .hero-tag{display:inline-block;background:var(--cream);color:var(--red);padding:6px 14px;border-radius:999px;font-weight:700;font-size:12px;letter-spacing:1.2px;margin-bottom:26px}
 .hero h1{font-family:var(--font-serif);font-style:italic;font-size:clamp(50px,7vw,92px);line-height:.98;color:var(--cream);letter-spacing:-.5px;margin-bottom:24px;text-shadow:0 2px 24px rgba(0,0,0,.35)}
-.hero h1 .accent{color:var(--pink);font-family:var(--font-script);font-style:normal;display:block;font-size:.85em;line-height:1;margin-top:8px}
+.hero h1 .accent{color:#F8D97A;font-family:inherit;font-style:italic;display:inline}
 .hero p.lead{font-size:17px;max-width:520px;margin:0 auto 28px;color:var(--cream);opacity:.95;text-shadow:0 1px 10px rgba(0,0,0,.4)}
 .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
 .hero .btn-ghost{background:transparent;color:var(--cream);border-color:var(--cream)}
@@ -239,10 +239,10 @@ footer{background:var(--wine);color:var(--cream);padding:70px 28px 24px}
 </div>
 
 <section class="hero" id="top">
-  <div class="hero-bg" role="img" aria-label="Bolo rústico de morango com margaridas"></div>
+  <div class="hero-bg" role="img" aria-label="Bolo rosa com granulado colorido e cerejas"></div>
   <div class="hero-grid">
     <span class="hero-tag">★ NOVA IGUAÇU · DESDE SEMPRE</span>
-    <h1>Seu dia<br/><em>muito mais</em><span class="accent">feliz.</span></h1>
+    <h1>Seu dia muito mais <span class="accent">feliz.</span></h1>
     <p class="lead">Tortas, bolos de festa, salgados, pães especiais, sobremesas e o Kit-Festa que já virou tradição no bairro. Receita artesanal, sabor de sempre.</p>
     <div class="hero-ctas">
       <button class="btn btn-primary" onclick="openWA()">
